@@ -27,3 +27,15 @@ aidlc/diagnostics/
 .aidlc/base-source-listing.tsv
 .claude/settings.local.json
 # END AI-DLC:gitignore
+
+# Ken's Life Memories app
+node_modules/
+.next/
+# Local database and photos: never committed (NFR1)
+.data/
+# Secrets: never committed (NFR7)
+.env*
+!.env.example
+next-env.d.ts
+coverage/
+*.tsbuildinfo

@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #fdf6ec;
+  --color-paper: #fffaf3;
+  --color-sand: #f3e3cc;
+  --color-ink: #3b2f2f;
+  --color-ink-soft: #6b5a52;
+  --color-coral: #e76f51;
+  --color-coral-dark: #c4533a;
+  --color-amber: #f4a261;
+  --color-honey: #e9c46a;
+  --color-teal: #2a9d8f;
+  --color-night: #264653;
+
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  --font-display: ui-rounded, "SF Pro Rounded", "Nunito", "Trebuchet MS", "PingFang SC",
+    "Microsoft YaHei", system-ui, sans-serif;
+
+  --shadow-card: 0 10px 30px -12px rgb(59 47 47 / 0.35);
+  --shadow-soft: 0 4px 14px -6px rgb(59 47 47 / 0.25);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Paper-like texture for the page background. */
+body {
+  background-image:
+    radial-gradient(circle at 20% 10%, rgb(244 162 97 / 0.08), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgb(42 157 143 / 0.07), transparent 35%);
+  min-height: 100dvh;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-teal);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* ---------- Character walk cycle (FR8.1) ---------- */
+.klm-char .klm-limb {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+}
+
+.klm-char[data-walking="true"] .klm-leg-front,
+.klm-char[data-walking="true"] .klm-arm-back {
+  animation: klm-swing var(--klm-step, 0.46s) ease-in-out infinite alternate;
+}
+
+.klm-char[data-walking="true"] .klm-leg-back,
+.klm-char[data-walking="true"] .klm-arm-front {
+  animation: klm-swing-rev var(--klm-step, 0.46s) ease-in-out infinite alternate;
+}
+
+.klm-char[data-walking="true"] .klm-torso {
+  animation: klm-bob calc(var(--klm-step, 0.46s) / 1) ease-in-out infinite alternate;
+}
+
+.klm-char[data-walking="false"] .klm-torso {
+  animation: klm-breathe 2.8s ease-in-out infinite;
+}
+
+@keyframes klm-swing {
+  from {
+    transform: rotate(24deg);
+  }
+  to {
+    transform: rotate(-24deg);
+  }
+}
+
+@keyframes klm-swing-rev {
+  from {
+    transform: rotate(-24deg);
+  }
+  to {
+    transform: rotate(24deg);
+  }
+}
+
+@keyframes klm-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-2.5px);
+  }
+}
+
+@keyframes klm-breathe {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-1px);
+  }
+}
+
+/* Gentle floating for the explore-space hint bubble. */
+@keyframes klm-float {
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+  50% {
+    transform: translate(-50%, -4px);
+  }
+}
+
+.klm-float {
+  animation: klm-float 1.8s ease-in-out infinite;
+}
+
+/* Reduced motion: every transition becomes an instant change (NFR4). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.klm-no-scrollbar {
+  scrollbar-width: none;
+}
+.klm-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

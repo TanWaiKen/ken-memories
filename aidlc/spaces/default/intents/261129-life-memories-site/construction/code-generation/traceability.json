@@ -1,0 +1,259 @@
+{
+  "stage": "code-generation",
+  "upstream_ids": [
+    "FR1.1",
+    "FR1.2",
+    "FR1.3",
+    "FR1.4",
+    "FR2.1",
+    "FR2.2",
+    "FR2.3",
+    "FR2.4",
+    "FR2.5",
+    "FR2.6",
+    "FR3.1",
+    "FR3.2",
+    "FR4.1",
+    "FR4.2",
+    "FR5.1",
+    "FR5.2",
+    "FR5.3",
+    "FR6.1",
+    "FR6.2",
+    "FR6.3",
+    "FR6.4",
+    "FR6.5",
+    "FR6.6",
+    "FR6.7",
+    "FR7.1",
+    "FR7.2",
+    "FR8.1",
+    "FR8.2",
+    "FR8.3",
+    "FR8.4",
+    "FR8.5",
+    "FR8.6",
+    "FR8.7",
+    "NFR1",
+    "NFR2",
+    "NFR3",
+    "NFR4",
+    "NFR5",
+    "NFR6",
+    "NFR7",
+    "NFR8",
+    "NFR9"
+  ],
+  "coverage": [
+    {
+      "id": "FR1.1",
+      "status": "OK",
+      "target": "src/lib/auth/password.ts"
+    },
+    {
+      "id": "FR1.2",
+      "status": "OK",
+      "target": "src/proxy.ts"
+    },
+    {
+      "id": "FR1.3",
+      "status": "OK",
+      "target": "src/lib/auth/rateLimit.ts"
+    },
+    {
+      "id": "FR1.4",
+      "status": "OK",
+      "target": "src/lib/auth/session.ts"
+    },
+    {
+      "id": "FR2.1",
+      "status": "OK",
+      "target": "src/components/story/TitleScreen.tsx"
+    },
+    {
+      "id": "FR2.2",
+      "status": "OK",
+      "target": "src/lib/domain/story.ts"
+    },
+    {
+      "id": "FR2.3",
+      "status": "OK",
+      "target": "src/components/story/AgeCounter.tsx"
+    },
+    {
+      "id": "FR2.4",
+      "status": "OK",
+      "target": "src/components/story/ChapterCard.tsx"
+    },
+    {
+      "id": "FR2.5",
+      "status": "OK",
+      "target": "src/components/story/LifeProgress.tsx"
+    },
+    {
+      "id": "FR2.6",
+      "status": "OK",
+      "target": "src/components/ui/EmptyState.tsx"
+    },
+    {
+      "id": "FR3.1",
+      "status": "OK",
+      "target": "src/lib/domain/timeline.ts"
+    },
+    {
+      "id": "FR3.2",
+      "status": "OK",
+      "target": "src/lib/domain/story.ts"
+    },
+    {
+      "id": "FR4.1",
+      "status": "OK",
+      "target": "src/lib/domain/browse.ts"
+    },
+    {
+      "id": "FR4.2",
+      "status": "OK",
+      "target": "src/lib/domain/browse.ts"
+    },
+    {
+      "id": "FR5.1",
+      "status": "OK",
+      "target": "src/components/memory/MemoryView.tsx"
+    },
+    {
+      "id": "FR5.2",
+      "status": "OK",
+      "target": "src/components/gallery/Lightbox.tsx"
+    },
+    {
+      "id": "FR5.3",
+      "status": "OK",
+      "target": "src/lib/domain/dates.ts"
+    },
+    {
+      "id": "FR6.1",
+      "status": "OK",
+      "target": "src/lib/domain/age.ts"
+    },
+    {
+      "id": "FR6.2",
+      "status": "OK",
+      "target": "src/lib/repo/chapters.ts"
+    },
+    {
+      "id": "FR6.3",
+      "status": "OK",
+      "target": "src/lib/repo/memories.ts"
+    },
+    {
+      "id": "FR6.4",
+      "status": "OK",
+      "target": "src/components/studio/imageResize.ts"
+    },
+    {
+      "id": "FR6.5",
+      "status": "OK",
+      "target": "src/lib/repo/photos.ts"
+    },
+    {
+      "id": "FR6.6",
+      "status": "OK",
+      "target": "src/lib/domain/validation.ts"
+    },
+    {
+      "id": "FR6.7",
+      "status": "OK",
+      "target": "src/components/studio/fields.tsx"
+    },
+    {
+      "id": "FR7.1",
+      "status": "OK",
+      "target": "src/lib/i18n/dictionaries.ts"
+    },
+    {
+      "id": "FR7.2",
+      "status": "OK",
+      "target": "src/lib/i18n/format.ts"
+    },
+    {
+      "id": "FR8.1",
+      "status": "OK",
+      "target": "src/components/story/StoryPlayer.tsx"
+    },
+    {
+      "id": "FR8.2",
+      "status": "OK",
+      "target": "src/lib/domain/character.ts"
+    },
+    {
+      "id": "FR8.3",
+      "status": "OK",
+      "target": "src/components/story/ExploreSpace.tsx"
+    },
+    {
+      "id": "FR8.4",
+      "status": "OK",
+      "target": "src/lib/domain/explore.ts"
+    },
+    {
+      "id": "FR8.5",
+      "status": "OK",
+      "target": "src/lib/domain/story.ts"
+    },
+    {
+      "id": "FR8.6",
+      "status": "OK",
+      "target": "src/components/story/progressStore.ts"
+    },
+    {
+      "id": "FR8.7",
+      "status": "OK",
+      "target": "src/components/studio/LookPicker.tsx"
+    },
+    {
+      "id": "NFR1",
+      "status": "OK",
+      "target": "src/lib/api/photoRoute.ts"
+    },
+    {
+      "id": "NFR2",
+      "status": "OK",
+      "target": "src/components/ui/Nav.tsx"
+    },
+    {
+      "id": "NFR3",
+      "status": "OK",
+      "target": "src/lib/api/photoRoute.ts"
+    },
+    {
+      "id": "NFR4",
+      "status": "OK",
+      "target": "src/components/ui/Providers.tsx"
+    },
+    {
+      "id": "NFR5",
+      "status": "OK",
+      "target": "src/components/studio/imageResize.ts"
+    },
+    {
+      "id": "NFR6",
+      "status": "OK",
+      "target": "src/lib/db/client.ts"
+    },
+    {
+      "id": "NFR7",
+      "status": "OK",
+      "target": "src/lib/env.ts"
+    },
+    {
+      "id": "NFR8",
+      "status": "OK",
+      "target": "src/lib/api/uploadRoute.ts"
+    },
+    {
+      "id": "NFR9",
+      "status": "OK",
+      "target": "src/components/story/useGameLoop.ts"
+    }
+  ]
+}
